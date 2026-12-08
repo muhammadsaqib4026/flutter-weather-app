@@ -1,4 +1,5 @@
 # weather_app
+Real-time weather forecasting
 
 A new Flutter project.
 
